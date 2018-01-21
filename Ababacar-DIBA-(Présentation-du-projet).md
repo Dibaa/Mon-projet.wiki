@@ -1,6 +1,6 @@
 
 
-Nom do Projet : > LOGICIEL DE GESTION DES URGENCES DES HOPITAUX >
+Nom do Projet : > APPLICATION DE GESTION DES URGENCES DES HOPITAUX >
 
 Descprition du Projet
 
