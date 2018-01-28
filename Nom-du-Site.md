@@ -1,1 +1,0 @@
-Le site a pour nom Boussole electorale
