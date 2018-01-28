@@ -1,1 +1,0 @@
-![calpé](https://www.google.sn/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjWxNvXovvYAhXIKewKHSlOAkEQjRx6BAgAEAY&url=http%3A%2F%2Fqrick.net%2Flanguage%2FFR%2Fretrouver-ses-objets-grace-a-un-qrcode.php&psig=AOvVaw2jCyUo9KRo_R3hiHM94tyM&ust=1517249583924385)
